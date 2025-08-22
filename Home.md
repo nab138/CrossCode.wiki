@@ -1,5 +1,3 @@
-# CrossCode Wiki
-
 Welcome to the CrossCode wiki! Please note that CrossCode is in early development and may have many bugs.
 
 ## Getting Started

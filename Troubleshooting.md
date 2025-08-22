@@ -16,3 +16,6 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 - Try again (sometimes login randomly fails)
 - Try a different anisette server in Edit > Preferences > Apple ID
 - Reset Saved Credentials in Edit > Preferences > Apple ID
+
+# Too many certificates
+- Select a certificate to revoke in Edit > Preferences > Certificates

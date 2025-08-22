@@ -1,0 +1,29 @@
+<img align="left" width="80" height="80" src="https://github.com/nab138/CrossCode/blob/main/logo.png">
+
+# CrossCode
+
+Welcome to the CrossCode wiki!
+
+## Getting Started
+
+Before you can start using YCode, you need to setup a few things. The YCode home page will show you what needs to be done.
+
+After you have completed the initial setup, you can create a new project using a template. 
+
+## Testing on iDevice
+
+In order to test your app, you will need to connect your iPhone/iPad over USB.
+
+> **Note: On Windows, you will need iTunes installed!**
+
+1. Plug your device into your computer via a cable.
+2. Trust your computer on your device (if prompted).
+3. Select the refresh button in the top right to scan for devices. 
+4. Press Build & Install in the top right corner and wait. 
+5. Log in with your Apple ID. This does not have to be the same Apple ID your device is registered with, and it is actually recommended to user a burner account.
+7. Wait until the app is installed
+
+**First Time Instructions Only** (Not necessary if you have sideloaded on this device before)
+
+8. Open Settings > General > VPN & Device Management on your device and approve of the Developer App linked to your Apple ID's email.
+9. If your device is running iOS/iPadOS 16 or higher, you must now enable Developer Mode. Open the Settings app, tap “Privacy & Security”, scroll to the bottom and toggle Developer Mode on.

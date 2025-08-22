@@ -1,12 +1,12 @@
 Welcome to the CrossCode wiki! Please note that CrossCode is in early development and may have many bugs.
 
-## Getting Started
+# Getting Started
 
 Before you can start using YCode, you need to setup a few things. The YCode home page will show you what needs to be done.
 
 After you have completed the initial setup, you can create a new project using a template. 
 
-## Testing on iDevice
+# Testing on iDevice
 
 In order to test your app, you will need to connect your iPhone/iPad over USB.
 

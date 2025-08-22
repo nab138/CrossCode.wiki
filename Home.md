@@ -10,7 +10,7 @@ After you have completed the initial setup, you can create a new project using a
 
 In order to test your app, you will need to connect your iPhone/iPad over USB.
 
-> **Note: On Windows, you will need iTunes installed!**
+> Note: On Windows, you may need iTunes or apple devices installed. This has not been thoroughly tested.
 
 1. Plug your device into your computer via a cable.
 2. Trust your computer on your device (if prompted).

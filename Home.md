@@ -16,7 +16,7 @@ In order to test your app, you will need to connect your iPhone/iPad over USB.
 2. Trust your computer on your device (if prompted).
 3. Select the refresh button in the top right to scan for devices. 
 4. Press Build & Install in the top right corner and wait. 
-5. Log in with your Apple ID. This does not have to be the same Apple ID your device is registered with, and it is actually recommended to user a burner account.
+5. Log in with your Apple ID. This does not have to be the same Apple ID your device is registered with, and it is actually recommended to user a burner account. Note however that the burner account must be logged in on at least one device before it can be used for sideloading.
 7. Wait until the app is installed
 
 **First Time Instructions Only** (Not necessary if you have sideloaded on this device before)

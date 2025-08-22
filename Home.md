@@ -1,6 +1,4 @@
-<img align="left" width="80" height="80" src="https://github.com/nab138/CrossCode/blob/main/logo.png">
-
-# CrossCode
+# CrossCode Wiki
 
 Welcome to the CrossCode wiki!
 

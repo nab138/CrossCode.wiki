@@ -10,7 +10,7 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 - Build your app and then restart SourceKit with Build > Restart LSP
 
 # App loads indefinitely
-- Rerun with `--showMainWindow`. If the app works after this, please open an issue. If a white screen is seen, please open an issue with the error from the console.
+- Rerun with `--showMainWindow`. If the app works after this, please open an issue. If a blank screen is shown, please open an issue with the error from the console.
 
 # Unable to login
 - Try again (sometimes login randomly fails)

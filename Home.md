@@ -2,7 +2,7 @@ Welcome to the CrossCode wiki! Please note that CrossCode is in early developmen
 
 # Getting Started
 
-Before you can start using CrossCode, you need to setup a few things. The CrossCode home page will show you what needs to be done.
+Before you can start using CrossCode, you need to setup a few things. CrossCode will show you what needs to be done when you open the app.
 
 After you have completed the initial setup, you can create a new project using a template. 
 

@@ -1,5 +1,11 @@
 Please try the fixes here before opening an issue. In general, try fixes from top to bottom
 
+# Installing SDK Changing permissions of 'dsymutil': operation not permitted
+- Run `wsl --shutdown` in a terminal and try again
+
+# Install SDK stuck on Move Files
+- This takes a really long time on Windows right now. Be patient, it may take several hours on slower systems.
+
 # No devices found
 - Ensure your device is connected via USB
 - On Windows, ensure you have iTunes installed

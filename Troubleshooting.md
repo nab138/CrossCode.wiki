@@ -21,7 +21,7 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 
 # No devices found
 - Ensure your device is connected via USB
-- On Windows, ensure you have iTunes installed
+- On Windows, try installing iTunes
 
 # No error reporting, autocomplete, etc
 - Check the SourceKit-LSP Tab in the bottom console for errors

@@ -1,6 +1,7 @@
 Please try the fixes here before opening an issue. In general, try fixes from top to bottom
 
 # App loads indefinitely
+- On linux, loading should only take ~10s or less. On windows, it can take up to a couple minutes, especially if wsl is not already started. Please be patient before attempting other fixes.
 - Rerun with `--showMainWindow`. If the app works after this, please open an issue. If a blank screen is shown, please open an issue with the error from the console.
 
 # Swift Toolchain not detected

@@ -14,7 +14,7 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 - Use the deb or rpm instead of the AppImage
 
 # Install SDK: Changing permissions of 'dsymutil': operation not permitted
-- Run `wsl --shutdown` in a terminal and try again
+- On Windows, Run `wsl --shutdown` in a terminal and try again
 
 # Install SDK: Stuck on Move Files
 - This takes a really long time on Windows right now. Be patient, it may take several hours.

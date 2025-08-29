@@ -35,3 +35,6 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 
 # Too many certificates
 - Select a certificate to revoke in Edit > Preferences > Certificates
+
+# The code execution cannot proceed because MSVCP140.dll was not found.
+- Install [vc_redist.x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) (or [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe))

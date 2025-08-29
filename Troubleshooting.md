@@ -19,6 +19,10 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 # Install SDK: Stuck on Move Files
 - This takes a really long time on Windows right now. Be patient, it may take several hours.
 
+# Install SDK: Fails to Unxip
+- On linux, attempt running the binary from CrossCode's files manually (e.x. `/usr/lib/CrossCode/unxip Xcode.xip`). If this succeeds, or you acquire an extracted copy from a Mac, shift + click on Install SDK and select the `.app`.
+- On windows, you can attempt the above, but I am not sure if it will work do to WSL path weirdness. If you have to attempt this, please open an issue to let me know. 
+
 # No devices found
 - Ensure your device is connected via USB
 - On Windows, try installing iTunes

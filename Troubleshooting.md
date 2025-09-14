@@ -21,13 +21,6 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 # Install SDK: Changing permissions of 'dsymutil': operation not permitted
 - On Windows, Run `wsl --shutdown` in a terminal and try again
 
-# Install SDK: Stuck on Move Files
-- This takes a really long time on Windows right now. Be patient, it may take several hours.
-
-# Install SDK: Fails to Unxip
-- On linux, attempt running the binary from CrossCode's files manually (e.x. `/usr/lib/CrossCode/unxip Xcode.xip`). If this succeeds, or you acquire an extracted copy from a Mac, shift + click on Install SDK and select the `.app`.
-- On windows, you can attempt the above, but I am not sure if it will work do to WSL path weirdness. If you have to attempt this, please open an issue to let me know. 
-
 # No devices found
 - Ensure your device is connected via USB
 - On Windows, try installing iTunes
@@ -47,3 +40,6 @@ Please try the fixes here before opening an issue. In general, try fixes from to
 
 # The code execution cannot proceed because MSVCP140.dll was not found.
 - Install [vc_redist.x64](https://aka.ms/vs/16/release/vc_redist.x64.exe) (or [x86](https://aka.ms/vs/16/release/vc_redist.x86.exe))
+
+# `*** Signal 4: Backtracing from 0x7ff99fcf3d00... failed ***`
+- Ensure you are using WSL 2
